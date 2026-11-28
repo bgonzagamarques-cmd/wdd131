@@ -32,13 +32,18 @@ h1 {
 }
 
 #menu-btn {
-  background: transparent;
+  background-color: #002776;
   border: 1px solid #ffffff;
   color: #ffffff;
   font-size: 1.3rem;
   padding: 0.25rem 0.6rem;
   border-radius: 4px;
   cursor: pointer;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
 }
 
 .navigation {
@@ -59,7 +64,7 @@ h1 {
   text-decoration: none;
   padding: 0.5rem 0.75rem;
   border-radius: 4px;
-  background-color: rgba(255, 255, 255, 0.08);
+  background-color: #003399;
 }
 
 .navigation a:hover {
@@ -90,7 +95,7 @@ main {
   background-color: #ffffff;
   border-radius: 8px;
   padding: 1rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px #00000014;
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
