@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Álbum de Templos Filtrados</title>
+  <meta name="description" content="Galeria dinâmica de templos com filtros por época e tamanho para a disciplina WDD 131.">
+  <meta name="author" content="Beatriz Gonzaga Marques Albuquerque">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/templos-filtrados.css">
+  <link rel="stylesheet" href="estilos/templos-filtrados-grandes.css" media="(min-width: 650px)">
+  <script src="scripts/templos-filtrados.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>Álbum de Templos</h1>
+      <button id="menu-btn" type="button" aria-label="Abrir Menu">☰</button>
+    </div>
+    <nav>
+      <ul id="nav-list" class="navigation">
+        <li><a href="#" id="filtro-inicio" data-filtro="inicio">Página Inicial</a></li>
+        <li><a href="#" id="filtro-antigos" data-filtro="antigos">Antigos</a></li>
+        <li><a href="#" id="filtro-novos" data-filtro="novos">Novos</a></li>
+        <li><a href="#" id="filtro-grandes" data-filtro="grandes">Grandes</a></li>
+        <li><a href="#" id="filtro-pequenos" data-filtro="pequenos">Pequenos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 id="titulo-secao">Todos os Templos</h2>
+    <div id="grade-templos"></div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="ano-atual"></span> Beatriz Gonzaga Marques Albuquerque | Salvador, Bahia</p>
+    <p>Última modificação: <span id="ultima-modificacao"></span></p>
+  </footer>
+</body>
+</html>
