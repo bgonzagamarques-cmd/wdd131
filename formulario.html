@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avaliação de Produto — WDD 131</title>
+  <meta name="description" content="Formulário responsivo de avaliação de produto com envio para página de confirmação.">
+  <meta name="author" content="Beatriz Gonzaga Marques Albuquerque">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/formulario.css">
+  <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Avaliação do Produto</h1>
+    <p>Partilhe a sua experiência com o produto</p>
+  </header>
+
+  <main>
+    <form id="form-avaliacao" method="get" action="avaliacao.html">
+      <!-- Nome do Produto -->
+      <div class="campo">
+        <label for="produto">Nome do Produto *</label>
+        <select id="produto" name="produto" required>
+          <option value="" disabled selected>Selecione um Produto...</option>
+        </select>
+      </div>
+
+      <!-- Classificação Geral (1 a 5 estrelas) -->
+      <fieldset class="campo">
+        <legend>Classificação Geral *</legend>
+        <div class="estrelas-grupo">
+          <div class="estrela-opcao">
+            <input type="radio" id="estrela1" name="classificacao" value="1" required>
+            <label for="estrela1">&#9733;</label>
+          </div>
+          <div class="estrela-opcao">
+            <input type="radio" id="estrela2" name="classificacao" value="2" required>
+            <label for="estrela2">&#9733;&#9733;</label>
+          </div>
+          <div class="estrela-opcao">
+            <input type="radio" id="estrela3" name="classificacao" value="3" required>
+            <label for="estrela3">&#9733;&#9733;&#9733;</label>
+          </div>
+          <div class="estrela-opcao">
+            <input type="radio" id="estrela4" name="classificacao" value="4" required>
+            <label for="estrela4">&#9733;&#9733;&#9733;&#9733;</label>
+          </div>
+          <div class="estrela-opcao">
+            <input type="radio" id="estrela5" name="classificacao" value="5" required>
+            <label for="estrela5">&#9733;&#9733;&#9733;&#9733;&#9733;</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Data de Instalação -->
+      <div class="campo">
+        <label for="data-instalacao">Data de Instalação *</label>
+        <input type="date" id="data-instalacao" name="dataInstalacao" required>
+      </div>
+
+      <!-- Recursos Úteis -->
+      <fieldset class="campo">
+        <legend>Quais recursos você achou úteis no produto? (Marque todos que se aplicam)</legend>
+        <div class="opcoes-lista">
+          <div class="opcao-item">
+            <input type="checkbox" id="recurso-durabilidade" name="recursos" value="Durabilidade">
+            <label for="recurso-durabilidade">Durabilidade</label>
+          </div>
+          <div class="opcao-item">
+            <input type="checkbox" id="recurso-facilidade" name="recursos" value="Facilidade de Uso">
+            <label for="recurso-facilidade">Facilidade de Uso</label>
+          </div>
+          <div class="opcao-item">
+            <input type="checkbox" id="recurso-desempenho" name="recursos" value="Desempenho">
+            <label for="recurso-desempenho">Desempenho</label>
+          </div>
+          <div class="opcao-item">
+            <input type="checkbox" id="recurso-design" name="recursos" value="Design">
+            <label for="recurso-design">Design</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Avaliação Escrita (Opcional) -->
+      <div class="campo">
+        <label for="avaliacao-escrita">Avaliação Escrita (Opcional)</label>
+        <textarea id="avaliacao-escrita" name="avaliacaoEscrita" rows="4"></textarea>
+      </div>
+
+      <!-- Nome de Usuário (Opcional) -->
+      <div class="campo">
+        <label for="nome-usuario">Seu Nome (Opcional)</label>
+        <input type="text" id="nome-usuario" name="nomeUsuario">
+      </div>
+
+      <!-- Botão de Envio -->
+      <div class="campo">
+        <input type="submit" value="Publicar Avaliação" class="botao-enviar">
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="ano-atual"></span> Beatriz Gonzaga Marques Albuquerque — WDD 131 | Salvador, Bahia</p>
+  </footer>
+</body>
+</html>
