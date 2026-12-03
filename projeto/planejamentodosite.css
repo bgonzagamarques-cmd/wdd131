@@ -1,0 +1,195 @@
+:root {
+  --cor-fundo: #fffdf2;
+  --cor-destaque-amarelo: #fff3b0;
+  --cor-primaria-rosa: #c2185b;
+  --cor-texto: #2b192e;
+  --cor-borda: #e2b8c8;
+  --fonte-titulo: "Fredoka", sans-serif;
+  --fonte-corpo: "Nunito", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-corpo);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--cor-primaria-rosa);
+  color: #ffffff;
+  text-align: center;
+  padding: 1.75rem 1rem;
+  border-bottom: 5px solid var(--cor-destaque-amarelo);
+}
+
+header h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+main {
+  max-width: 960px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+section {
+  background-color: #ffffff;
+  border: 2px solid var(--cor-borda);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+
+h2 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-primaria-rosa);
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid var(--cor-destaque-amarelo);
+  padding-bottom: 0.35rem;
+}
+
+h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-texto);
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+p + p {
+  margin-top: 0.65rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+code {
+  background-color: var(--cor-destaque-amarelo);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+/* Amostras de Cores */
+.paleta-cores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.9rem;
+}
+
+.amostra-cor {
+  border: 2px solid var(--cor-texto);
+  border-radius: 8px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cor-fundo {
+  background-color: #fffdf2;
+  color: #2b192e;
+}
+
+.cor-destaque-amarelo {
+  background-color: #fff3b0;
+  color: #2b192e;
+}
+
+.cor-primaria-rosa {
+  background-color: #c2185b;
+  color: #ffffff;
+}
+
+.cor-texto {
+  background-color: #2b192e;
+  color: #ffffff;
+}
+
+/* Exemplos de Tipografia */
+.exemplo-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.2rem;
+  color: var(--cor-primaria-rosa);
+}
+
+.exemplo-corpo {
+  font-family: var(--fonte-corpo);
+  font-weight: 700;
+}
+
+/* Wireframes */
+.wireframes-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  .wireframes-container {
+    grid-template-columns: 1fr 1.6fr;
+    align-items: start;
+  }
+}
+
+.wireframe-box {
+  border: 2px dashed var(--cor-primaria-rosa);
+  background-color: var(--cor-fundo);
+  border-radius: 8px;
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.mobile-frame {
+  max-width: 280px;
+}
+
+.wf-bloco {
+  background-color: var(--cor-destaque-amarelo);
+  border: 1px solid var(--cor-texto);
+  border-radius: 4px;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.wf-header,
+.wf-footer {
+  background-color: #fce4ec;
+}
+
+.wf-hero {
+  padding: 1.1rem 0.5rem;
+}
+
+.wf-grid-desktop {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+  background-color: var(--cor-destaque-amarelo);
+  border-top: 2px solid var(--cor-borda);
+  font-size: 0.9rem;
+}
