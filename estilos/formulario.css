@@ -156,3 +156,18 @@ footer {
   border-top: 2px solid var(--borda-suave);
   font-size: 0.9rem;
 }
+@media (min-width: 640px) {
+  main {
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+  }
+
+  form,
+  .confirmacao-box {
+    padding: 2rem;
+  }
+
+  .estrelas-grupo {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
