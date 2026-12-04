@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de receitas de merenda escolar saudável, filtros por faixa etária e formulário para enviar novas ideias de lanche.">
+  <meta name="author" content="Beatriz Gonzaga Marques Albuquerque">
+  <title>Receitas &amp; Sugestões | Merenda Prática</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/projeto.css">
+  <script src="scripts/projeto.js" defer></script>
+</head>
+<body>
+  <header class="topo-site">
+    <div class="container cabecalho-conteudo">
+      <a href="index.html" class="marca">Merenda Prática</a>
+      <button type="button" class="botao-menu" id="botao-menu" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="navegacao-principal" id="navegacao-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="lanches.html" class="ativo" aria-current="page">Receitas &amp; Sugestões</a></li>
+          <li><a href="itens.html">Itens da Loja</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="secao">
+      <div class="container">
+        <div class="cabecalho-secao cabecalho-com-contador">
+          <div>
+            <h1>Receitas para a lancheira</h1>
+            <p>Opções práticas para o dia a dia escolar, com favoritos salvos no navegador.</p>
+          </div>
+          <p class="contador-favoritos" id="contador-favoritos">Favoritos salvos: 0</p>
+        </div>
+
+        <div class="barra-filtros" role="group" aria-label="Filtrar receitas por categoria ou idade">
+          <button type="button" class="filtro-btn ativo" data-filtro="todas">Todas</button>
+          <button type="button" class="filtro-btn" data-filtro="infantil">Crianças (3+ anos)</button>
+          <button type="button" class="filtro-btn" data-filtro="adolescente">Adolescentes (11+ anos)</button>
+          <button type="button" class="filtro-btn" data-filtro="doce">Doces saudáveis</button>
+        </div>
+
+        <div id="grade-receitas" class="grade-tres"></div>
+      </div>
+    </section>
+
+    <section class="secao secao-suave" aria-labelledby="titulo-sugestao">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-sugestao">Enviar nova ideia de lanche</h2>
+          <p>Compartilhe uma receita que funciona bem na rotina da sua casa para entrar na lista.</p>
+        </div>
+
+        <form class="formulario-receita" id="form-sugestao-receita">
+          <div class="grade-dois">
+            <div class="campo">
+              <label for="nome-receita">Nome da receita</label>
+              <input type="text" id="nome-receita" name="nomeReceita" required placeholder="Ex.: Crepioca de banana com canela">
+            </div>
+
+            <div class="campo">
+              <label for="faixa-etaria">Indicado para</label>
+              <select id="faixa-etaria" name="faixaEtaria" required>
+                <option value="">Selecione...</option>
+                <option value="infantil">Crianças (a partir de 3 anos)</option>
+                <option value="adolescente">Adolescentes (11+ anos)</option>
+                <option value="todas">Todas as idades</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="tempo-preparo">Tempo de preparo (minutos)</label>
+              <input type="number" id="tempo-preparo" name="tempoPreparo" min="1" max="120" required placeholder="Ex.: 15">
+            </div>
+
+            <div class="campo">
+              <label for="categoria-lanche">Tipo de lanche</label>
+              <input type="text" id="categoria-lanche" name="categoriaLanche" list="lista-categorias" required placeholder="Escolha ou digite">
+              <datalist id="lista-categorias">
+                <option value="Salgado prático">
+                <option value="Doce saudável">
+                <option value="Fruta e acompanhamento">
+              </datalist>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="ingredientes-preparo">Ingredientes e como montar</label>
+            <textarea id="ingredientes-preparo" name="ingredientesPreparo" rows="4" required placeholder="Liste os ingredientes principais e como embalar na lancheira..."></textarea>
+          </div>
+
+          <div class="campo">
+            <label for="email-responsavel">Seu e-mail (opcional)</label>
+            <input type="email" id="email-responsavel" name="emailResponsavel" placeholder="nome@exemplo.com">
+          </div>
+
+          <button type="submit" class="botao botao-primario">Salvar sugestão</button>
+          <div id="mensagem-sugestao" class="mensagem-retorno" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape-site">
+    <div class="container rodape-conteudo">
+      <p>&copy; <span id="ano-atual">2026</span> Beatriz Gonzaga Marques Albuquerque • Merenda Prática</p>
+      <a href="referencias.html">Referências</a>
+    </div>
+  </footer>
+</body>
+</html>

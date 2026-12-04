@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia prático de merenda escolar saudável para crianças e adolescentes, com dicas de montagem, higiene e sugestões de lanches.">
+  <meta name="author" content="Beatriz Gonzaga Marques Albuquerque">
+  <title>Merenda Prática | Guia de Lancheira Saudável</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/projeto.css">
+  <script src="scripts/projeto.js" defer></script>
+</head>
+<body>
+  <header class="topo-site">
+    <div class="container cabecalho-conteudo">
+      <a href="index.html" class="marca">Merenda Prática</a>
+      <button type="button" class="botao-menu" id="botao-menu" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="navegacao-principal" id="navegacao-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+          <li><a href="lanches.html">Receitas &amp; Sugestões</a></li>
+          <li><a href="itens.html">Itens da Loja</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <p class="etiqueta">Rotina escolar sem correria</p>
+          <h1>Merenda escolar saudável, prática e saborosa</h1>
+          <p>Orientações diretas para montar lancheiras equilibradas para crianças pequenas e adolescentes, cuidar da conservação dos alimentos e variar o cardápio durante a semana.</p>
+          <div class="hero-acoes">
+            <a href="lanches.html" class="botao botao-primario">Ver receitas</a>
+            <a href="#gerador-lancheira" class="botao botao-secundario">Escolher Lanche</a>
+          </div>
+        </div>
+        <div class="hero-imagem">
+          <img src="imagens/sanduiche-divertido.jpeg" alt="Lancheira com sanduíche em formato de estrela, cubos de manga, iogurte e mirtilos" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-montagem">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-montagem">Como montar uma lancheira equilibrada</h2>
+          <p>Três grupos simples ajudam a manter a saciedade, a energia e o foco na escola.</p>
+        </div>
+
+        <div class="grade-tres">
+          <article class="cartao">
+            <h3>1. Energia do dia (Carboidratos)</h3>
+            <p>Dá disposição para estudar e brincar. Prefira pães integrais, wraps, aveia, tapioca ou milho.</p>
+          </article>
+          <article class="cartao">
+            <h3>2. Construtor e saciedade (Proteínas)</h3>
+            <p>Ajuda a sustentar a fome até o próximo lanche. Exemplos: frango desfiado, queijo, iogurte natural ou ovos.</p>
+          </article>
+          <article class="cartao">
+            <h3>3. Vitaminas e fibras (Frutas)</h3>
+            <p>Trazem cor, frescor e praticidade. Manga em cubos, uvas, banana ou maçã funcionam muito bem.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-suave" aria-labelledby="titulo-cuidados">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-cuidados">Conservação e higiene dos alimentos</h2>
+          <p>Cuidados essenciais no preparo e no transporte para evitar estrago ou contaminação.</p>
+        </div>
+
+        <div class="grade-dois">
+          <article class="cartao">
+            <h3>Higiene no preparo</h3>
+            <p>Lave bem as mãos, higienize frutas e folhas antes de cortar e utilize potes limpos e bem secos. Evite deixar alimentos perecíveis fora da geladeira por longos períodos antes de sair de casa.</p>
+          </article>
+          <article class="cartao">
+            <h3>Temperatura e transporte</h3>
+            <p>Use lancheira térmica e potes com boa vedação para não vazar na mochila. Mantenha a água sempre fresca em garrafa antivazamento e higienize o recipiente diariamente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="gerador-lancheira" aria-labelledby="titulo-gerador">
+      <div class="container">
+        <div class="caixa-gerador">
+          <div class="cabecalho-secao">
+            <h2 id="titulo-gerador">Montar combinação para a lancheira</h2>
+            <p>Escolha a faixa etária e clique em <strong>Escolher lanche</strong> para ver uma sugestão completa.</p>
+          </div>
+          <div class="opcoes-gerador">
+            <label for="filtro-idade-gerador">Faixa etária:</label>
+            <select id="filtro-idade-gerador">
+              <option value="todas">Todas as idades</option>
+              <option value="infantil">Crianças (a partir de 3 anos)</option>
+              <option value="adolescente">Adolescentes (11+ anos)</option>
+            </select>
+            <button type="button" class="botao botao-primario" id="btn-gerar-combinacao">Escolher lanche</button>
+          </div>
+          <div id="resultado-combinacao" class="resultado-combinacao" aria-live="polite">
+            <p>Clique em <strong>Escolher lanche</strong> para ver uma sugestão de lancheira.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape-site">
+    <div class="container rodape-conteudo">
+      <p>&copy; <span id="ano-atual">2026</span> Beatriz Gonzaga Marques Albuquerque • Merenda Prática</p>
+      <a href="referencias.html">Referências</a>
+    </div>
+  </footer>
+</body>
+</html>
