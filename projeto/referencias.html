@@ -1,36 +1,60 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Referências de imagens e conteúdos utilizados no projeto Merenda Prática.">
+  <meta name="description" content="Referências e atribuições de imagens e conteúdo do site Merenda Prática.">
   <meta name="author" content="Beatriz Gonzaga Marques Albuquerque">
   <title>Referências | Merenda Prática</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/projeto.css">
+  <script src="scripts/projeto.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>Referências do Projeto</h1>
-    <p><a href="index.html">Voltar ao Início</a></p>
+  <header class="topo-site">
+    <div class="container cabecalho-conteudo">
+      <a href="index.html" class="marca">Merenda Prática</a>
+      <button type="button" class="botao-menu" id="botao-menu" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="navegacao-principal" id="navegacao-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="lanches.html">Receitas &amp; Sugestões</a></li>
+          <li><a href="itens.html">Itens da Loja</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section>
-      <h2>Imagens</h2>
-      <ul>
-        <li>Imagens de receitas e acessórios escolares (<code>sanduiche-divertido.jpeg</code>, <code>wrap-frango.jpeg</code>, <code>mini-muffins.jpeg</code>, <code>lancheira-termica.jpeg</code>, <code>garrafa-antivazamento.jpeg</code>, <code>kit-potes.jpeg</code> e <code>talheres-portateis.jpeg</code>): geradas com apoio de inteligência artificial para o projeto do curso WDD 131 e otimizadas para uso web[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span)[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span).</li>
-      </ul>
-    </section>
+  <main class="secao">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h1>Referências e Atribuições</h1>
+        <p>Fontes utilizadas na criação dos textos e imagens do site Merenda Prática.</p>
+      </div>
 
-    <section>
-      <h2>Conteúdo e Orientações</h2>
-      <ul>
-        <li>Planeamento de conteúdo e organização de lancheiras baseados na experiência prática do quotidiano escolar e nas diretrizes do projeto final do curso WDD 131 (BYU-Pathway Worldwide)[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span).</li>
-      </ul>
-    </section>
+      <article class="cartao" style="margin-bottom: 1.5rem;">
+        <h2>Imagens</h2>
+        <p>Imagens de receitas e acessórios escolares (<code>sanduiche-divertido.jpeg</code>, <code>wrap-frango.jpeg</code>, <code>mini-muffins.jpeg</code>, <code>lancheira-termica.jpeg</code>, <code>garrafa-antivazamento.jpeg</code>, <code>potes-divisorias.jpeg</code> e <code>talheres-portateis.jpeg</code>) geradas especialmente para o projeto do curso WDD 131, comprimidas em aplicativo de compressão e otimizadas para uso da web.</p>
+      </article>
+
+      <article class="cartao">
+        <h2>Conteúdo e Orientações</h2>
+        <p>Planejamento de conteúdo e organização de lancheiras baseados na experiência prática do cotidiano escolar e nas diretrizes do projeto final do curso WDD 131 (BYU-Pathway Worldwide).</p>
+      </article>
+    </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Beatriz Gonzaga Marques Albuquerque • Merenda Prática</p>
+  <footer class="rodape-site">
+    <div class="container rodape-conteudo">
+      <p>&copy; <span id="ano-atual">2026</span> Beatriz Gonzaga Marques Albuquerque • Merenda Prática</p>
+      <a href="index.html">Voltar ao Início</a>
+    </div>
   </footer>
 </body>
 </html>
